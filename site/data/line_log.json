@@ -53279,6 +53279,27 @@
     "total": 43.5,
     "ts": "2026-11-30T02:13Z",
     "version": "v2.1"
+   },
+   {
+    "cz": null,
+    "czpa": null,
+    "czph": null,
+    "day": "2026-11-29",
+    "fd": 3.0,
+    "fdpa": 100,
+    "fdph": -120,
+    "kind": "check",
+    "line": 3.5,
+    "mgm": 3.5,
+    "mgmpa": -118,
+    "mgmph": -102,
+    "model": 5.55,
+    "pa": -118,
+    "ph": -101,
+    "src": "DK",
+    "total": 43.5,
+    "ts": "2026-11-30T03:41Z",
+    "version": "v2.1"
    }
   ],
   "time": "20:15",
