@@ -24,7 +24,8 @@ NAME_TO_ABBR = {
 }
 
 # Extra books shown on the line movement chart: Odds API key -> short code used in the data
-EXTRA_BOOKS = {"fanduel": "fd", "williamhill_us": "cz", "betmgm": "mgm"}   # williamhill_us = Caesars
+# pinnacle is listed in The Odds API's EU region; asking for it by name works with any region
+EXTRA_BOOKS = {"fanduel": "fd", "williamhill_us": "cz", "betmgm": "mgm", "pinnacle": "pin"}   # williamhill_us = Caesars
 
 
 def fetch(key_env="ODDS_API_KEY", markets="spreads,totals"):

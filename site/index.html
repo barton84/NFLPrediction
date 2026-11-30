@@ -601,7 +601,7 @@ function renderHeader(){
   if (m.lines_checked && new Date(m.lines_checked) > built){
     const lc = new Date(m.lines_checked), lh = (Date.now()-lc.getTime())/3.6e6;
     const lago = lh < 1 ? Math.max(1, Math.round(lh*60))+" min ago" : lh < 48 ? Math.round(lh)+" hr ago" : Math.round(lh/24)+" days ago";
-    $("meta-line").innerHTML += ` · <span title="DraftKings, FanDuel, Caesars and BetMGM spreads are rechecked about 8 times a day between model updates. Last check ${lc.toLocaleString("en-US",{timeZone:"America/Chicago", hour:"numeric", minute:"2-digit"})} CT.">Lines checked ${lago}</span>`;
+    $("meta-line").innerHTML += ` · <span title="DraftKings, FanDuel, Caesars, BetMGM and Pinnacle spreads are rechecked about 8 times a day between model updates. Last check ${lc.toLocaleString("en-US",{timeZone:"America/Chicago", hour:"numeric", minute:"2-digit"})} CT.">Lines checked ${lago}</span>`;
   }
   const w = D.season_weeks.reduce((a,x)=>({w:a.w+x.wins,l:a.l+x.losses}),{w:0,l:0});
   const flagged = D.this_week.filter(g=>g.result==null && g.line!=null && Math.abs(spreadState(g).edge) >= threshold).length;
@@ -1009,12 +1009,15 @@ function renderMovement(g, pre = "move"){
   // every book as a list of {t, line, ph, pa}
   const sh = (SHARP && SHARP[g.id] && SHARP[g.id].books) || {};
   const allBooks = MV_BOOKS.map(b=>{
-    const ser = b.sharp ? (sh[b.k] || []).map(p=>({t: tOf({ts: p.t}), line: p.line, ph: p.ph, pa: p.pa}))
-                        : pts.filter(p=>p[b.k]!=null).map(p=>({t: p.t, line: p[b.k], ph: p[b.k+"ph"], pa: p[b.k+"pa"]}));
+    // Circa / Pinnacle: OddsPapi's full history once a game is over; until then, any points
+    // from the 8-a-day line checks (Pinnacle comes through The Odds API)
+    const full = b.sharp && sh[b.k] && sh[b.k].length;
+    const ser = full ? sh[b.k].map(p=>({t: tOf({ts: p.t}), line: p.line, ph: p.ph, pa: p.pa}))
+                     : pts.filter(p=>p[b.k]!=null).map(p=>({t: p.t, line: p[b.k], ph: p[b.k+"ph"], pa: p[b.k+"pa"]}));
     ser.sort((a,c)=>a.t-c.t);
     // drop one-off blips (a point 2+ away from both neighbors while they agree), e.g. a brief alternate line
     const clean = ser.filter((p,i)=> i===0 || i===ser.length-1 || !(Math.abs(ser[i-1].line-ser[i+1].line)<=1 && Math.abs(p.line-ser[i-1].line)>=2 && Math.abs(p.line-ser[i+1].line)>=2));
-    return {...b, pts: clean, last: clean[clean.length-1]};
+    return {...b, pts: clean, last: clean[clean.length-1], full: !!full};
   }).filter(b=>b.pts.length);
   const on = mvSaved(), avail = [{k:"dk", name:"DraftKings", color:"var(--accent)"}, ...allBooks];
   if (!avail.some(b=>on.has(b.k))) avail.forEach(b=>on.add(b.k));   // never show an empty chart
@@ -1109,7 +1112,7 @@ function renderMovement(g, pre = "move"){
   const diff = others.filter(b=>Math.abs(b.last.line - ll.line) >= 0.01).map(b=>`${b.name} has ${g.home} ${fmtSpread(-b.last.line)}`);
   const andList = a => a.length > 2 ? a.slice(0,-1).join(", ") + " and " + a[a.length-1] : a.join(" and ");
   const bookNote = !others.length ? "" : (same.length ? ` ${andList(same)} ${same.length>1?"have":"has"} the same number as ${lead.name}.` : "") + (diff.length ? ` ${diff.join(", ")}.` : "");
-  const tail = bookNote + ` Last checked ${when(last.t)} CT.${showDK?" Open dots are checks with no change.":""}${books.length + showDK > 1 ? " Lines that run side by side are at the same number." : ""}${books.some(b=>b.sharp) ? " Circa and Pinnacle show every move from the opener to kickoff." : (g.result==null ? " Circa and Pinnacle are added after the game ends: OddsPapi's free plan only shares their line history for finished games." : "")} Tap a dot for the time and price.`;
+  const tail = bookNote + ` Last checked ${when(last.t)} CT.${showDK?" Open dots are checks with no change.":""}${books.length + showDK > 1 ? " Lines that run side by side are at the same number." : ""}${books.some(b=>b.full) ? " Circa and Pinnacle show every move from the opener to kickoff." : (g.result==null ? " Pinnacle is checked 8 times a day; once the game is over, Circa and Pinnacle's full line history (every move) is added." : "")} Tap a dot for the time and price.`;
   $(pre+"-note").innerHTML = (Math.abs(ll.line - lf.line) < 0.01
     ? `${lead.name} is back where it started on ${leadDay}${nMoves?` after ${nMoves} move${nMoves===1?"":"s"}`:", no movement"}.`
     : `${lead.name} has moved <b>${Math.abs(ll.line-lf.line).toFixed(1)} points ${toward>0?"toward":"away from"} the model</b> since ${leadDay} (the model's side was ${sideTeam}).`) + tail;
@@ -1299,8 +1302,8 @@ function renderHow(){
     <h3>What updates and what stays fixed</h3>
     <ul>
       <li><b>Every morning:</b> team ratings (after each week's games), QB adj (projected starters and the injury report), DraftKings lines, and weather forecasts.</li>
-      <li><b>About 8 times a day:</b> DraftKings, FanDuel, Caesars and BetMGM spreads are rechecked. The DraftKings line and edge update, and every book is added to the line movement chart. The model's own numbers only change on the morning update.</li>
-      <li><b>Circa and Pinnacle:</b> their full line history, from the opener to kickoff, is pulled from OddsPapi once each game is over (their free plan only shares history for finished games). It shows on Results, and on Game Detail for games already played.</li>
+      <li><b>About 8 times a day:</b> DraftKings, FanDuel, Caesars, BetMGM and Pinnacle spreads are rechecked. The DraftKings line and edge update, and every book is added to the line movement chart. The model's own numbers only change on the morning update.</li>
+      <li><b>Circa and Pinnacle:</b> Pinnacle is included in the 8 daily line checks. Once each game is over, the full line history for Circa and Pinnacle, every move from the opener to kickoff, is pulled from OddsPapi (their free plan only shares history for finished games) and replaces the daily Pinnacle points.</li>
       <li><b>Once a year, before Week 1:</b> each team's win total, which sets where its rating starts.</li>
       <li><b>Fixed all season:</b> the weights in both equations. They're fitted only on completed seasons and saved to a file, so they change only when we retrain on purpose, normally once a year after the season. Each retrain gets a new model version so the closing line value section can show whether it helped.</li>
     </ul>`;
