@@ -6,7 +6,10 @@
   command = ""
   # Skip the deploy when a push only changed data files (exit 0 = skip).
   # Anything else under site/ (or this file) still deploys as usual.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site netlify.toml ':(exclude)site/data'"
+  # Compare with the previous commit (Netlify's CACHED_COMMIT_REF is not usable here: a site
+  # with no build step has no build cache, so it equals the current commit and every deploy
+  # would be skipped). If the previous commit can't be read, the command fails and Netlify deploys.
+  ignore = "git diff --quiet HEAD^ HEAD -- site netlify.toml ':(exclude)site/data'"
 
 [[headers]]
   for = "/data/*"
