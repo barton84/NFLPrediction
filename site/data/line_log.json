@@ -51229,8 +51229,10 @@
  },
  "2026_12_BAL_HOU": {
   "away": "BAL",
+  "close_consensus": 6.5,
   "date": "2026-11-29",
   "home": "HOU",
+  "result": 3.0,
   "season": 2026,
   "snaps": [
    {
@@ -55083,8 +55085,10 @@
  },
  "2026_12_LV_CLE": {
   "away": "LV",
+  "close_consensus": 6.5,
   "date": "2026-11-29",
   "home": "CLE",
+  "result": -3.0,
   "season": 2026,
   "snaps": [
    {
@@ -56143,8 +56147,10 @@
  },
  "2026_12_NE_LAC": {
   "away": "NE",
+  "close_consensus": -3.0,
   "date": "2026-11-29",
   "home": "LAC",
+  "result": -25.0,
   "season": 2026,
   "snaps": [
    {
@@ -59075,8 +59081,10 @@
  },
  "2026_12_NYJ_MIA": {
   "away": "NYJ",
+  "close_consensus": -6.5,
   "date": "2026-11-29",
   "home": "MIA",
+  "result": -11.0,
   "season": 2026,
   "snaps": [
    {
@@ -60441,8 +60449,10 @@
  },
  "2026_12_SEA_SF": {
   "away": "SEA",
+  "close_consensus": -1.5,
   "date": "2026-11-29",
   "home": "SF",
+  "result": 3.0,
   "season": 2026,
   "snaps": [
    {
@@ -62416,8 +62426,10 @@
  },
  "2026_12_WAS_ARI": {
   "away": "WAS",
+  "close_consensus": -6.0,
   "date": "2026-11-29",
   "home": "ARI",
+  "result": -10.0,
   "season": 2026,
   "snaps": [
    {
