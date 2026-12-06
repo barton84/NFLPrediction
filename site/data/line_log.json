@@ -64342,6 +64342,30 @@
     "total": 44.5,
     "ts": "2026-12-06T13:48Z",
     "version": "v2.1"
+   },
+   {
+    "cz": null,
+    "czpa": null,
+    "czph": null,
+    "day": "2026-12-06",
+    "fd": -8.5,
+    "fdpa": -110,
+    "fdph": -110,
+    "kind": "daily",
+    "line": -8.5,
+    "mgm": -8.5,
+    "mgmpa": -105,
+    "mgmph": -105,
+    "model": -9.13,
+    "pa": -109,
+    "ph": -110,
+    "pin": -8.5,
+    "pinpa": 103,
+    "pinph": -114,
+    "src": "DK",
+    "total": 44.5,
+    "ts": "2026-12-06T21:19Z",
+    "version": "v2.1"
    }
   ],
   "time": "16:25",
@@ -65263,6 +65287,30 @@
     "src": "DK",
     "total": 44.5,
     "ts": "2026-12-06T13:48Z",
+    "version": "v2.1"
+   },
+   {
+    "cz": null,
+    "czpa": null,
+    "czph": null,
+    "day": "2026-12-06",
+    "fd": 7.0,
+    "fdpa": -115,
+    "fdph": -105,
+    "kind": "daily",
+    "line": 6.5,
+    "mgm": 7.0,
+    "mgmpa": -118,
+    "mgmph": -102,
+    "model": 6.07,
+    "pa": -105,
+    "ph": -115,
+    "pin": 7.0,
+    "pinpa": -117,
+    "pinph": 106,
+    "src": "DK",
+    "total": 44.5,
+    "ts": "2026-12-06T21:19Z",
     "version": "v2.1"
    }
   ],
@@ -67108,6 +67156,30 @@
     "total": 51.5,
     "ts": "2026-12-06T13:48Z",
     "version": "v2.1"
+   },
+   {
+    "cz": null,
+    "czpa": null,
+    "czph": null,
+    "day": "2026-12-06",
+    "fd": 6.5,
+    "fdpa": -104,
+    "fdph": -116,
+    "kind": "daily",
+    "line": 7.0,
+    "mgm": 7.0,
+    "mgmpa": -118,
+    "mgmph": -102,
+    "model": 6.14,
+    "pa": -112,
+    "ph": -107,
+    "pin": 7.0,
+    "pinpa": -112,
+    "pinph": 100,
+    "src": "DK",
+    "total": 51.5,
+    "ts": "2026-12-06T21:19Z",
+    "version": "v2.1"
    }
   ],
   "time": "20:15",
@@ -67115,8 +67187,10 @@
  },
  "2026_13_DET_ATL": {
   "away": "DET",
+  "close_consensus": -6.5,
   "date": "2026-12-06",
   "home": "ATL",
+  "result": -8.0,
   "season": 2026,
   "snaps": [
    {
@@ -69874,6 +69948,30 @@
     "total": 36.5,
     "ts": "2026-12-06T13:48Z",
     "version": "v2.1"
+   },
+   {
+    "cz": null,
+    "czpa": null,
+    "czph": null,
+    "day": "2026-12-06",
+    "fd": -2.5,
+    "fdpa": 100,
+    "fdph": -120,
+    "kind": "daily",
+    "line": -2.5,
+    "mgm": -2.0,
+    "mgmpa": -108,
+    "mgmph": -110,
+    "model": -0.88,
+    "pa": -104,
+    "ph": -115,
+    "pin": -2.5,
+    "pinpa": 101,
+    "pinph": -112,
+    "src": "DK",
+    "total": 36.5,
+    "ts": "2026-12-06T21:19Z",
+    "version": "v2.1"
    }
   ],
   "time": "20:20",
@@ -71175,8 +71273,10 @@
  },
  "2026_13_LAC_TB": {
   "away": "LAC",
+  "close_consensus": 6.0,
   "date": "2026-12-06",
   "home": "TB",
+  "result": 8.0,
   "season": 2026,
   "snaps": [
    {
@@ -73941,8 +74041,10 @@
  },
  "2026_13_SF_NYG": {
   "away": "SF",
+  "close_consensus": -7.0,
   "date": "2026-12-06",
   "home": "NYG",
+  "result": -10.0,
   "season": 2026,
   "snaps": [
    {
@@ -74863,8 +74965,10 @@
  },
  "2026_13_WAS_TEN": {
   "away": "WAS",
+  "close_consensus": -3.5,
   "date": "2026-12-06",
   "home": "TEN",
+  "result": 7.0,
   "season": 2026,
   "snaps": [
    {
