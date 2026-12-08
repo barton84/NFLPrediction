@@ -63427,8 +63427,10 @@
  },
  "2026_13_BUF_NE": {
   "away": "BUF",
+  "close_consensus": -8.5,
   "date": "2026-12-06",
   "home": "NE",
+  "result": 2.0,
   "season": 2026,
   "snaps": [
    {
@@ -64373,8 +64375,10 @@
  },
  "2026_13_CAR_MIN": {
   "away": "CAR",
+  "close_consensus": 6.5,
   "date": "2026-12-06",
   "home": "MIN",
+  "result": 13.0,
   "season": 2026,
   "snaps": [
    {
@@ -65319,8 +65323,10 @@
  },
  "2026_13_CIN_CLE": {
   "away": "CIN",
+  "close_consensus": -7.0,
   "date": "2026-12-06",
   "home": "CLE",
+  "result": 17.0,
   "season": 2026,
   "snaps": [
    {
@@ -68303,8 +68309,10 @@
  },
  "2026_13_GB_NO": {
   "away": "GB",
+  "close_consensus": -6.5,
   "date": "2026-12-06",
   "home": "NO",
+  "result": -13.0,
   "season": 2026,
   "snaps": [
    {
@@ -69225,8 +69233,10 @@
  },
  "2026_13_HOU_PIT": {
   "away": "HOU",
+  "close_consensus": -2.5,
   "date": "2026-12-06",
   "home": "PIT",
+  "result": 3.0,
   "season": 2026,
   "snaps": [
    {
@@ -70243,8 +70253,10 @@
  },
  "2026_13_JAX_CHI": {
   "away": "JAX",
+  "close_consensus": 3.0,
   "date": "2026-12-06",
   "home": "CHI",
+  "result": 18.0,
   "season": 2026,
   "snaps": [
    {
@@ -72461,8 +72473,10 @@
  },
  "2026_13_MIA_DEN": {
   "away": "MIA",
+  "close_consensus": 16.5,
   "date": "2026-12-06",
   "home": "DEN",
+  "result": 31.0,
   "season": 2026,
   "snaps": [
    {
@@ -73383,8 +73397,10 @@
  },
  "2026_13_PHI_ARI": {
   "away": "PHI",
+  "close_consensus": -3.5,
   "date": "2026-12-06",
   "home": "ARI",
+  "result": 1.0,
   "season": 2026,
   "snaps": [
    {
