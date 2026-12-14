@@ -76171,8 +76171,10 @@
  },
  "2026_14_ATL_CLE": {
   "away": "ATL",
+  "close_consensus": 3.5,
   "date": "2026-12-13",
   "home": "CLE",
+  "result": 14.0,
   "season": 2026,
   "snaps": [
    {
@@ -78327,8 +78329,10 @@
  },
  "2026_14_CHI_MIA": {
   "away": "CHI",
+  "close_consensus": -16.5,
   "date": "2026-12-13",
   "home": "MIA",
+  "result": -6.0,
   "season": 2026,
   "snaps": [
    {
@@ -79393,8 +79397,10 @@
  },
  "2026_14_DEN_NYJ": {
   "away": "DEN",
+  "close_consensus": -3.0,
   "date": "2026-12-13",
   "home": "NYJ",
+  "result": -2.0,
   "season": 2026,
   "snaps": [
    {
@@ -80459,8 +80465,10 @@
  },
  "2026_14_HOU_WAS": {
   "away": "HOU",
+  "close_consensus": -3.0,
   "date": "2026-12-13",
   "home": "WAS",
+  "result": 3.0,
   "season": 2026,
   "snaps": [
    {
@@ -81525,8 +81533,10 @@
  },
  "2026_14_IND_PHI": {
   "away": "IND",
+  "close_consensus": 3.0,
   "date": "2026-12-13",
   "home": "PHI",
+  "result": -27.0,
   "season": 2026,
   "snaps": [
    {
@@ -82591,8 +82601,10 @@
  },
  "2026_14_KC_CIN": {
   "away": "KC",
+  "close_consensus": -2.5,
   "date": "2026-12-13",
   "home": "CIN",
+  "result": 10.0,
   "season": 2026,
   "snaps": [
    {
@@ -83657,8 +83669,10 @@
  },
  "2026_14_LAC_LV": {
   "away": "LAC",
+  "close_consensus": 3.0,
   "date": "2026-12-13",
   "home": "LV",
+  "result": -23.0,
   "season": 2026,
   "snaps": [
    {
@@ -84747,8 +84761,10 @@
  },
  "2026_14_LA_SF": {
   "away": "LA",
+  "close_consensus": 4.5,
   "date": "2026-12-13",
   "home": "SF",
+  "result": 15.0,
   "season": 2026,
   "snaps": [
    {
@@ -86281,8 +86297,10 @@
  },
  "2026_14_NO_CAR": {
   "away": "NO",
+  "close_consensus": 6.0,
   "date": "2026-12-13",
   "home": "CAR",
+  "result": 17.0,
   "season": 2026,
   "snaps": [
    {
@@ -87347,8 +87365,10 @@
  },
  "2026_14_NYG_SEA": {
   "away": "NYG",
+  "close_consensus": 9.5,
   "date": "2026-12-13",
   "home": "SEA",
+  "result": 28.0,
   "season": 2026,
   "snaps": [
    {
@@ -89520,6 +89540,30 @@
     "total": 37.5,
     "ts": "2026-12-13T19:21Z",
     "version": "v2.1"
+   },
+   {
+    "cz": null,
+    "czpa": null,
+    "czph": null,
+    "day": "2026-12-13",
+    "fd": 6.5,
+    "fdpa": -110,
+    "fdph": -110,
+    "kind": "daily",
+    "line": 6.5,
+    "mgm": 6.5,
+    "mgmpa": -110,
+    "mgmph": -108,
+    "model": 8.09,
+    "pa": -111,
+    "ph": -108,
+    "pin": 6.5,
+    "pinpa": -110,
+    "pinph": -102,
+    "src": "DK",
+    "total": 37.5,
+    "ts": "2026-12-14T04:25Z",
+    "version": "v2.1"
    }
   ],
   "time": "20:15",
@@ -89527,8 +89571,10 @@
  },
  "2026_14_TB_BAL": {
   "away": "TB",
+  "close_consensus": 2.5,
   "date": "2026-12-13",
   "home": "BAL",
+  "result": -1.0,
   "season": 2026,
   "snaps": [
    {
@@ -90593,8 +90639,10 @@
  },
  "2026_14_TEN_DET": {
   "away": "TEN",
+  "close_consensus": 9.5,
   "date": "2026-12-13",
   "home": "DET",
+  "result": 7.0,
   "season": 2026,
   "snaps": [
    {
