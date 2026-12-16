@@ -2,10 +2,10 @@
  "SF@LAC": {
   "commence": "2026-12-18T01:15:00Z",
   "home_spread": 10.5,
-  "home_price": -106,
-  "away_price": -114,
+  "home_price": -110,
+  "away_price": -109,
   "total": 50.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": 10.5,
    "home_price": -105,
@@ -13,15 +13,15 @@
    "total": 50.5
   },
   "mgm": {
-   "home_spread": 11.0,
-   "home_price": -112,
-   "away_price": -105,
-   "total": 50.5
+   "home_spread": 10.5,
+   "home_price": -108,
+   "away_price": -110,
+   "total": 51.0
   },
   "pin": {
    "home_spread": 11.5,
-   "home_price": -118,
-   "away_price": 105,
+   "home_price": -124,
+   "away_price": 110,
    "total": 50.5
   }
  },
@@ -31,7 +31,7 @@
   "home_price": -111,
   "away_price": -108,
   "total": 39.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": 11.5,
    "home_price": -110,
@@ -40,9 +40,9 @@
   },
   "mgm": {
    "home_spread": 11.5,
-   "home_price": -108,
-   "away_price": -110,
-   "total": 39.0
+   "home_price": -110,
+   "away_price": -108,
+   "total": 39.5
   },
   "pin": {
    "home_spread": 11.5,
@@ -54,10 +54,10 @@
  "CHI@BUF": {
   "commence": "2026-12-20T01:20:00Z",
   "home_spread": -3.0,
-  "home_price": -106,
-  "away_price": -113,
+  "home_price": -101,
+  "away_price": -118,
   "total": 56.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": -2.5,
    "home_price": -120,
@@ -65,9 +65,9 @@
    "total": 56.5
   },
   "mgm": {
-   "home_spread": -3.0,
-   "home_price": -102,
-   "away_price": -118,
+   "home_spread": -2.5,
+   "home_price": -120,
+   "away_price": 100,
    "total": 56.5
   },
   "pin": {
@@ -83,7 +83,7 @@
   "home_spread": -5.5,
   "home_price": -108,
   "total": 41.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -110,
    "home_spread": -5.5,
@@ -108,19 +108,19 @@
   "away_price": -104,
   "home_spread": -2.5,
   "home_price": -115,
-  "total": 38.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "total": 39.5,
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -105,
    "home_spread": -2.5,
    "home_price": -115,
-   "total": 38.5
+   "total": 39.5
   },
   "mgm": {
-   "away_price": -108,
+   "away_price": -105,
    "home_spread": -2.5,
    "home_price": -112,
-   "total": 39.0
+   "total": 39.5
   },
   "pin": {
    "away_price": -103,
@@ -135,17 +135,17 @@
   "home_price": -106,
   "away_price": -113,
   "total": 55.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": 3.5,
-   "home_price": -106,
-   "away_price": -114,
+   "home_price": -110,
+   "away_price": -110,
    "total": 55.5
   },
   "mgm": {
    "home_spread": 3.5,
-   "home_price": -105,
-   "away_price": -112,
+   "home_price": -108,
+   "away_price": -110,
    "total": 55.5
   },
   "pin": {
@@ -157,15 +157,15 @@
  },
  "CLE@NYG": {
   "commence": "2026-12-20T18:00:00Z",
-  "away_price": -120,
+  "away_price": -121,
   "home_spread": -3.0,
-  "home_price": 100,
+  "home_price": 101,
   "total": 41.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
-   "away_price": 100,
-   "home_spread": -2.5,
-   "home_price": -120,
+   "away_price": -115,
+   "home_spread": -3.0,
+   "home_price": -105,
    "total": 41.5
   },
   "mgm": {
@@ -187,7 +187,7 @@
   "home_price": -109,
   "away_price": -110,
   "total": 42.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": -13.5,
    "home_price": -108,
@@ -209,53 +209,53 @@
  },
  "JAX@HOU": {
   "commence": "2026-12-20T18:00:00Z",
-  "home_spread": -3.5,
-  "home_price": 100,
-  "away_price": -120,
+  "home_spread": -3.0,
+  "home_price": -103,
+  "away_price": -117,
   "total": 42.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
-   "home_spread": -3.5,
-   "home_price": -108,
-   "away_price": -112,
-   "total": 42.5
-  },
-  "mgm": {
-   "home_spread": -3.5,
+   "home_spread": -3.0,
    "home_price": -105,
    "away_price": -115,
    "total": 42.5
   },
+  "mgm": {
+   "home_spread": -3.0,
+   "home_price": -102,
+   "away_price": -118,
+   "total": 42.5
+  },
   "pin": {
-   "home_spread": -3.5,
-   "home_price": 102,
-   "away_price": -114,
+   "home_spread": -3.0,
+   "home_price": -103,
+   "away_price": -109,
    "total": 43.0
   }
  },
  "IND@TEN": {
   "commence": "2026-12-20T18:00:00Z",
-  "away_price": -125,
-  "home_spread": -1.5,
-  "home_price": 104,
-  "total": 47.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "away_price": -101,
+  "home_spread": 1.5,
+  "home_price": -119,
+  "total": 48.5,
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
-   "away_price": -120,
-   "home_spread": -1.5,
-   "home_price": 100,
+   "away_price": 100,
+   "home_spread": 1.5,
+   "home_price": -120,
    "total": 47.5
   },
   "mgm": {
-   "away_price": -118,
-   "home_spread": -1.0,
-   "home_price": -102,
-   "total": 47.5
+   "away_price": -105,
+   "home_spread": 1.0,
+   "home_price": -112,
+   "total": 48.0
   },
   "pin": {
-   "away_price": -103,
+   "away_price": -104,
    "home_spread": 1.0,
-   "home_price": -109,
+   "home_price": -108,
    "total": 48.0
   }
  },
@@ -265,7 +265,7 @@
   "home_spread": -6.5,
   "home_price": -115,
   "total": 42.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -110,
    "home_spread": -6.5,
@@ -273,13 +273,13 @@
    "total": 42.5
   },
   "mgm": {
-   "away_price": -108,
+   "away_price": -110,
    "home_spread": -6.5,
    "home_price": -110,
    "total": 42.5
   },
   "pin": {
-   "away_price": -104,
+   "away_price": -103,
    "home_spread": -6.5,
    "home_price": -109,
    "total": 42.5
@@ -291,102 +291,102 @@
   "home_price": -110,
   "away_price": -110,
   "total": 43.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": 4.5,
-   "home_price": -115,
-   "away_price": -105,
+   "home_price": -105,
+   "away_price": -115,
    "total": 43.5
   },
   "mgm": {
    "home_spread": 4.5,
-   "home_price": -110,
-   "away_price": -108,
+   "home_price": -108,
+   "away_price": -110,
    "total": 43.5
   },
   "pin": {
-   "home_spread": 4.5,
-   "home_price": -102,
-   "away_price": -111,
+   "home_spread": 5.0,
+   "home_price": -110,
+   "away_price": -102,
    "total": 43.5
   }
  },
  "DAL@LA": {
   "commence": "2026-12-20T21:25:00Z",
-  "away_price": -110,
-  "home_spread": -3.5,
-  "home_price": -109,
+  "away_price": 100,
+  "home_spread": -3.0,
+  "home_price": -120,
   "total": 51.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
-   "away_price": -110,
+   "away_price": -112,
    "home_spread": -3.5,
-   "home_price": -110,
+   "home_price": -108,
    "total": 51.5
   },
   "mgm": {
-   "away_price": -115,
-   "home_spread": -3.5,
-   "home_price": -105,
+   "away_price": 100,
+   "home_spread": -3.0,
+   "home_price": -120,
    "total": 51.5
   },
   "pin": {
-   "away_price": -114,
+   "away_price": -119,
    "home_spread": -3.5,
-   "home_price": 101,
+   "home_price": 106,
    "total": 51.0
   }
  },
  "DEN@LV": {
   "commence": "2026-12-20T21:25:00Z",
-  "away_price": -110,
-  "home_spread": 6.5,
-  "home_price": -109,
-  "total": 44.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "away_price": -108,
+  "home_spread": 7.0,
+  "home_price": -111,
+  "total": 45.5,
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
-   "away_price": -105,
+   "away_price": -120,
    "home_spread": 6.5,
-   "home_price": -115,
+   "home_price": 100,
    "total": 44.5
   },
   "mgm": {
    "away_price": -108,
-   "home_spread": 6.5,
+   "home_spread": 7.0,
    "home_price": -110,
    "total": 45.0
   },
   "pin": {
-   "away_price": -106,
-   "home_spread": 6.5,
-   "home_price": -106,
-   "total": 44.5
+   "away_price": -105,
+   "home_spread": 7.0,
+   "home_price": -108,
+   "total": 45.5
   }
  },
  "DET@MIN": {
   "commence": "2026-12-21T01:20:00Z",
-  "away_price": -107,
+  "away_price": -112,
   "home_spread": -4.5,
-  "home_price": -112,
-  "total": 45.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "home_price": -107,
+  "total": 44.5,
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
-   "away_price": -110,
+   "away_price": -116,
    "home_spread": -4.5,
-   "home_price": -110,
+   "home_price": -104,
    "total": 45.5
   },
   "mgm": {
-   "away_price": -108,
+   "away_price": -112,
    "home_spread": -4.5,
-   "home_price": -110,
+   "home_price": -105,
    "total": 45.0
   },
   "pin": {
-   "away_price": -105,
-   "home_spread": -4.5,
+   "away_price": -104,
+   "home_spread": -4.0,
    "home_price": -108,
-   "total": 46.0
+   "total": 44.5
   }
  },
  "NE@KC": {
@@ -394,25 +394,25 @@
   "home_spread": -10.5,
   "home_price": -110,
   "away_price": -109,
-  "total": 38.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "total": 37.5,
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": -10.5,
    "home_price": -110,
    "away_price": -110,
-   "total": 38.5
+   "total": 37.5
   },
   "mgm": {
    "home_spread": -10.5,
-   "home_price": -112,
+   "home_price": -110,
    "away_price": -108,
-   "total": 38.5
+   "total": 37.5
   },
   "pin": {
    "home_spread": -10.5,
-   "home_price": -105,
-   "away_price": -107,
-   "total": 39.0
+   "home_price": -104,
+   "away_price": -108,
+   "total": 37.5
   }
  },
  "HOU@PHI": {
@@ -421,7 +421,7 @@
   "home_spread": 6.5,
   "home_price": -104,
   "total": 41.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -110,
    "home_spread": 6.5,
@@ -435,7 +435,7 @@
   "home_price": -110,
   "away_price": -110,
   "total": 49.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": -5.5,
    "home_price": -105,
@@ -449,7 +449,7 @@
   "home_spread": 2.5,
   "home_price": -101,
   "total": 48.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -120,
    "home_spread": 2.5,
@@ -462,8 +462,8 @@
   "away_price": -111,
   "home_spread": -4.5,
   "home_price": -108,
-  "total": 40.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "total": 41.5,
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -110,
    "home_spread": -4.5,
@@ -477,7 +477,7 @@
   "home_spread": 7.5,
   "home_price": -105,
   "total": 51.5,
-  "updated": "2026-12-16T06:35:19Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -110,
    "home_spread": 8.5,
@@ -488,10 +488,10 @@
  "WAS@MIN": {
   "commence": "2026-12-27T01:00:00Z",
   "home_spread": -6.5,
-  "home_price": -109,
+  "home_price": -110,
   "away_price": -110,
   "total": 43.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": -5.5,
    "home_price": -115,
@@ -505,7 +505,7 @@
   "home_spread": -3.5,
   "home_price": -103,
   "total": 43.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -110,
    "home_spread": -3.0,
@@ -519,7 +519,7 @@
   "home_price": -110,
   "away_price": -110,
   "total": 43.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": 3.5,
    "home_price": -105,
@@ -533,7 +533,7 @@
   "home_price": -105,
   "away_price": -114,
   "total": 42.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": -1.5,
    "home_price": -110,
@@ -543,11 +543,11 @@
  },
  "CAR@PIT": {
   "commence": "2026-12-27T18:00:00Z",
-  "away_price": -104,
-  "home_spread": -1.5,
-  "home_price": -115,
+  "away_price": -115,
+  "home_spread": -2.5,
+  "home_price": -104,
   "total": 43.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -115,
    "home_spread": -2.5,
@@ -561,12 +561,12 @@
   "home_price": -115,
   "away_price": -104,
   "total": 49.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": -2.5,
    "home_price": -115,
    "away_price": -105,
-   "total": 48.5
+   "total": 49.5
   }
  },
  "LAC@MIA": {
@@ -575,7 +575,7 @@
   "home_spread": 3.5,
   "home_price": -115,
   "total": 41.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -105,
    "home_spread": 3.5,
@@ -589,7 +589,7 @@
   "home_spread": -2.5,
   "home_price": -110,
   "total": 41.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "away_price": -110,
    "home_spread": -2.5,
@@ -603,7 +603,7 @@
   "home_price": -110,
   "away_price": -110,
   "total": 48.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": 2.5,
    "home_price": 100,
@@ -617,7 +617,7 @@
   "home_price": -115,
   "away_price": -104,
   "total": 54.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": 3.5,
    "home_price": -115,
@@ -631,7 +631,7 @@
   "home_price": -110,
   "away_price": -110,
   "total": 49.5,
-  "updated": "2026-12-16T06:35:20Z",
+  "updated": "2026-12-16T21:47:16Z",
   "fd": {
    "home_spread": -6.5,
    "home_price": -110,
