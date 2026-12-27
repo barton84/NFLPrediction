@@ -314,25 +314,25 @@
  "TEN@LV": {
   "commence": "2026-12-27T21:05:00Z",
   "home_spread": -3.0,
-  "home_price": -105,
-  "away_price": -114,
-  "total": 51.5,
-  "updated": "2026-12-26T18:07:08Z",
+  "home_price": -107,
+  "away_price": -112,
+  "total": 52.5,
+  "updated": "2026-12-27T18:30:09Z",
   "fd": {
    "home_spread": -3.0,
-   "home_price": -105,
-   "away_price": -115,
+   "home_price": -108,
+   "away_price": -112,
    "total": 51.5
   },
   "mgm": {
    "home_spread": -3.0,
    "home_price": -102,
-   "away_price": -118,
+   "away_price": -108,
    "total": 52.0
   },
   "pin": {
    "home_spread": -2.5,
-   "home_price": -125,
+   "home_price": -123,
    "away_price": 111,
    "total": 51.5
   }
@@ -340,10 +340,10 @@
  "SF@KC": {
   "commence": "2026-12-27T21:25:00Z",
   "home_spread": 2.5,
-  "home_price": -103,
-  "away_price": -116,
-  "total": 46.5,
-  "updated": "2026-12-26T18:07:08Z",
+  "home_price": -104,
+  "away_price": -115,
+  "total": 47.5,
+  "updated": "2026-12-27T18:30:09Z",
   "fd": {
    "home_spread": 2.5,
    "home_price": 100,
@@ -351,56 +351,56 @@
    "total": 47.5
   },
   "mgm": {
-   "home_spread": 3.0,
-   "home_price": -120,
-   "away_price": 100,
-   "total": 47.0
+   "home_spread": 2.5,
+   "home_price": -105,
+   "away_price": -112,
+   "total": 47.5
   },
   "pin": {
-   "home_spread": 3.0,
-   "home_price": -121,
-   "away_price": 108,
+   "home_spread": 2.5,
+   "home_price": -101,
+   "away_price": -109,
    "total": 47.0
   }
  },
  "JAX@DAL": {
   "commence": "2026-12-28T01:20:00Z",
-  "home_spread": 3.5,
-  "home_price": -105,
-  "away_price": -114,
-  "total": 55.5,
-  "updated": "2026-12-26T18:07:08Z",
+  "home_spread": 3.0,
+  "home_price": -102,
+  "away_price": -118,
+  "total": 56.5,
+  "updated": "2026-12-27T18:30:09Z",
   "fd": {
    "home_spread": 3.5,
-   "home_price": -105,
-   "away_price": -115,
-   "total": 55.5
+   "home_price": -120,
+   "away_price": 100,
+   "total": 56.5
   },
   "mgm": {
-   "home_spread": 4.0,
-   "home_price": -110,
-   "away_price": -108,
-   "total": 55.0
+   "home_spread": 3.5,
+   "home_price": -120,
+   "away_price": 100,
+   "total": 56.5
   },
   "pin": {
    "home_spread": 3.5,
-   "home_price": -103,
-   "away_price": -110,
-   "total": 55.0
+   "home_price": -123,
+   "away_price": 112,
+   "total": 56.5
   }
  },
  "NYG@DET": {
   "commence": "2026-12-29T01:15:00Z",
   "home_spread": -6.0,
-  "home_price": -110,
-  "away_price": -109,
+  "home_price": -111,
+  "away_price": -108,
   "total": 50.5,
-  "updated": "2026-12-26T18:07:08Z",
+  "updated": "2026-12-27T18:30:09Z",
   "fd": {
    "home_spread": -5.5,
-   "home_price": -115,
-   "away_price": -105,
-   "total": 49.5
+   "home_price": -120,
+   "away_price": 100,
+   "total": 50.5
   },
   "mgm": {
    "home_spread": -6.0,
@@ -410,8 +410,8 @@
   },
   "pin": {
    "home_spread": -6.0,
-   "home_price": -104,
-   "away_price": -108,
+   "home_price": -106,
+   "away_price": -106,
    "total": 50.0
   }
  },
