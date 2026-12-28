@@ -112159,8 +112159,10 @@
  },
  "2026_16_ARI_NO": {
   "away": "ARI",
+  "close_consensus": 7.5,
   "date": "2026-12-27",
   "home": "NO",
+  "result": 25.0,
   "season": 2026,
   "snaps": [
    {
@@ -113957,8 +113959,10 @@
  },
  "2026_16_CAR_PIT": {
   "away": "CAR",
+  "close_consensus": -3.0,
   "date": "2026-12-27",
   "home": "PIT",
+  "result": -10.0,
   "season": 2026,
   "snaps": [
    {
@@ -115995,8 +115999,10 @@
  },
  "2026_16_CLE_BAL": {
   "away": "CLE",
+  "close_consensus": 3.0,
   "date": "2026-12-27",
   "home": "BAL",
+  "result": 3.0,
   "season": 2026,
   "snaps": [
    {
@@ -118309,8 +118315,10 @@
  },
  "2026_16_JAX_DAL": {
   "away": "JAX",
+  "close_consensus": -3.0,
   "date": "2026-12-27",
   "home": "DAL",
+  "result": -6.0,
   "season": 2026,
   "snaps": [
    {
@@ -119519,8 +119527,10 @@
  },
  "2026_16_LAC_MIA": {
   "away": "LAC",
+  "close_consensus": -4.5,
   "date": "2026-12-27",
   "home": "MIA",
+  "result": -2.0,
   "season": 2026,
   "snaps": [
    {
@@ -121389,8 +121399,10 @@
  },
  "2026_16_NE_NYJ": {
   "away": "NE",
+  "close_consensus": 2.5,
   "date": "2026-12-27",
   "home": "NYJ",
+  "result": 34.0,
   "season": 2026,
   "snaps": [
    {
@@ -123778,6 +123790,30 @@
     "total": 50.5,
     "ts": "2026-12-28T13:32Z",
     "version": "v2.1"
+   },
+   {
+    "cz": null,
+    "czpa": null,
+    "czph": null,
+    "day": "2026-12-28",
+    "fd": 7.0,
+    "fdpa": -115,
+    "fdph": -105,
+    "kind": "daily",
+    "line": 7.0,
+    "mgm": 7.0,
+    "mgmpa": -108,
+    "mgmph": -110,
+    "model": 8.29,
+    "pa": -106,
+    "ph": -114,
+    "pin": 7.5,
+    "pinpa": -115,
+    "pinph": 104,
+    "src": "DK",
+    "total": 50.5,
+    "ts": "2026-12-28T23:24Z",
+    "version": "v2.1"
    }
   ],
   "time": "20:15",
@@ -123785,8 +123821,10 @@
  },
  "2026_16_SF_KC": {
   "away": "SF",
+  "close_consensus": -1.5,
   "date": "2026-12-27",
   "home": "KC",
+  "result": 11.0,
   "season": 2026,
   "snaps": [
    {
@@ -124923,8 +124961,10 @@
  },
  "2026_16_TB_ATL": {
   "away": "TB",
+  "close_consensus": -3.0,
   "date": "2026-12-27",
   "home": "ATL",
+  "result": -17.0,
   "season": 2026,
   "snaps": [
    {
@@ -126013,8 +126053,10 @@
  },
  "2026_16_TEN_LV": {
   "away": "TEN",
+  "close_consensus": 2.5,
   "date": "2026-12-27",
   "home": "LV",
+  "result": 6.0,
   "season": 2026,
   "snaps": [
    {
